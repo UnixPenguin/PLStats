@@ -36,11 +36,11 @@ The data refreshes automatically every week from the latest OpenPowerlifting rel
 <!-- DATA-START (this block is rewritten by run_pipeline.py; do not edit by hand) -->
 ## Current data
 
-**OpenPowerlifting snapshot: 2026-11-07** · meets from 2016-11-04 to 2026-11-01 · default group (US, drug-tested, raw): 92,517 lifters (59,841 men, 32,677 women) with 218,759 results · last refreshed 2026-11-09
+**OpenPowerlifting snapshot: 2026-11-14** · meets from 2016-11-11 to 2026-11-08 · default group (US, drug-tested, raw): 92,450 lifters (59,791 men, 32,660 women) with 218,639 results · last refreshed 2026-11-16
 
 | Key result | Men | Women |
 |---|---:|---:|
-| N-Score version 3 (2026-11-09): Total = a · BW^b | 54.46 · BW^0.509 | 59.84 · BW^0.380 |
+| N-Score version 4 (2026-11-16): Total = a · BW^b | 54.45 · BW^0.509 | 59.92 · BW^0.380 |
 | N-Score correlation with bodyweight | -0.032 | -0.013 |
 | Dots correlation with bodyweight | +0.001 | -0.145 |
 | Spread of the squat/deadlift ratio (variance of its log) | 0.0145 | 0.0191 |
