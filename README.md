@@ -36,20 +36,20 @@ The data refreshes automatically every week from the latest OpenPowerlifting rel
 <!-- DATA-START (this block is rewritten by run_pipeline.py; do not edit by hand) -->
 ## Current data
 
-**OpenPowerlifting snapshot: 2026-11-14** · meets from 2016-11-11 to 2026-11-08 · default group (US, drug-tested, raw): 92,450 lifters (59,791 men, 32,660 women) with 218,639 results · last refreshed 2026-11-16
+**OpenPowerlifting snapshot: 2026-11-21** · meets from 2016-11-17 to 2026-11-15 · default group (US, drug-tested, raw): 92,666 lifters (59,933 men, 32,734 women) with 219,370 results · last refreshed 2026-11-23
 
 | Key result | Men | Women |
 |---|---:|---:|
-| N-Score version 4 (2026-11-16): Total = a · BW^b | 54.45 · BW^0.509 | 59.92 · BW^0.380 |
+| N-Score version 5 (2026-11-23): Total = a · BW^b | 54.49 · BW^0.509 | 60.00 · BW^0.379 |
 | N-Score correlation with bodyweight | -0.032 | -0.013 |
 | Dots correlation with bodyweight | +0.001 | -0.145 |
 | Spread of the squat/deadlift ratio (variance of its log) | 0.0145 | 0.0191 |
-| Spread of the squat/bench ratio (variance of its log) | 0.0193 | 0.0258 |
-| Spread of the deadlift/bench ratio (variance of its log) | 0.0221 | 0.0242 |
+| Spread of the squat/bench ratio (variance of its log) | 0.0193 | 0.0259 |
+| Spread of the deadlift/bench ratio (variance of its log) | 0.0221 | 0.0241 |
 
 The smaller the spread, the more alike lifters are in that ratio.
 
-Mean of lifters' best scores, men ÷ women: N-Score 0.989, Dots 1.138. Regression: R² = 0.715, typical error 83 kg, peak age 29.5 (from comparing lifters of different ages, not following anyone over time). Unique ΔR²: sex 0.311, bodyweight 0.073, age 0.012, year 0.003.
+Mean of lifters' best scores, men ÷ women: N-Score 0.989, Dots 1.139. Regression: R² = 0.714, typical error 83 kg, peak age 29.5 (from comparing lifters of different ages, not following anyone over time). Unique ΔR²: sex 0.311, bodyweight 0.073, age 0.012, year 0.003.
 
 Charts in [`figures/`](figures/) are from snapshot 2026-10-31.
 <!-- DATA-END -->
