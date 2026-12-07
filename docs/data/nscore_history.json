@@ -173,6 +173,35 @@
     }
    },
    "id": 6
+  },
+  {
+   "fit_date": "2026-12-07",
+   "snapshot": "2026-12-05",
+   "source_file": "openpowerlifting-2026-12-05-80016dd6.csv",
+   "data_from": "2016-12-02",
+   "data_to": "2026-11-29",
+   "population": "us-tested-raw-core",
+   "method": "v2: ln(Total) = ln(a) + b*ln(BW) by least squares, each lifter's results weighted to a total of 1; scale = 500 / 99th percentile of lifters' best Total/(a*BW^b), both sexes pooled",
+   "scale": 333.8901671800376,
+   "scale_quantile": 0.99,
+   "scale_n_lifters": 93291,
+   "coefficients": {
+    "M": {
+     "ln_a": 3.999371757316153,
+     "a": 54.56385991721939,
+     "b": 0.5090683216548993,
+     "n_results": 143178,
+     "n_lifters": 60368
+    },
+    "F": {
+     "ln_a": 4.092291277258865,
+     "a": 59.876929295058424,
+     "b": 0.37985229994956554,
+     "n_results": 77974,
+     "n_lifters": 32924
+    }
+   },
+   "id": 7
   }
  ],
  "about": "Every N-Score fit PLStats has published, oldest first. N-Score = Total / (a * BW^b) * scale, with a and b per sex. The fit is redone on each data refresh, so a score is only exactly comparable with scores from the same fit (same id)."
